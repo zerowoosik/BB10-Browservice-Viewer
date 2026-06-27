@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<qnx xmlns="http://www.qnx.com/schemas/application/1.0">
+    <id>com.example.Browservice_Viewer</id>
+    <name>Browservice-Viewer</name>
+    <versionNumber>1.0.0</versionNumber>
+    <buildId>1</buildId>
+    <description>Browservice viewer using the BlackBerry WebKit launcher shell</description>
+    <author>Example Inc.</author>
+
+    <asset path="browser" entry="true" type="Qnx/Elf">browser</asset>
+    <asset path="resources.rx">resources.rx</asset>
+    <asset path="chrome">chrome</asset>
+    <asset path="app_icon_browser.png">app_icon_browser.png</asset>
+    <asset path="ca_browser.png">ca_browser.png</asset>
+    <asset path="ca_browser_private.png">ca_browser_private.png</asset>
+    <asset path="public/bing.png" public="true">bing.png</asset>
+    <asset path="public/google.png" public="true">google.png</asset>
+    <asset path="public/yahoo.png" public="true">yahoo.png</asset>
+
+    <entryPointType>Qnx/WebKit</entryPointType>
+
+    <initialWindow>
+        <autoOrients>true</autoOrients>
+        <systemChrome>none</systemChrome>
+        <transparent>true</transparent>
+    </initialWindow>
+
+    <env var="WK_ENABLE_SYMBOLIC_LINK_RESOLUTION_FOR_SECURITY_ORIGIN" value="true" />
+
+    <permission>access_internet</permission>
+    <permission>access_shared</permission>
+    <permission>run_when_backgrounded</permission>
+
+    <icon>
+        <image>app_icon_browser.png</image>
+    </icon>
+</qnx>
